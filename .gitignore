@@ -1,0 +1,42 @@
+# ----------------------
+# dependencies
+# ----------------------
+node_modules/
+
+# ----------------------
+# environment variables
+# ----------------------
+.env
+.env.*
+Frontend(react)/.env
+
+# ----------------------
+# firebase secrets
+# ----------------------
+firebase-service-account.json
+src/workers/firebase-service-account.json
+
+# ----------------------
+# logs
+# ----------------------
+logs
+*.log
+npm-debug.log*
+
+# ----------------------
+# build folders
+# ----------------------
+dist/
+build/
+
+# ----------------------
+# OS files
+# ----------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# editor files
+# ----------------------
+.vscode/
+.idea/
